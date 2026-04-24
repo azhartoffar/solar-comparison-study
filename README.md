@@ -4,8 +4,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Project Status](https://img.shields.io/badge/Status-Phase%201%3A%20Bench%20Prototyping-blue)]()
-[![Contributors](https://img.shields.io/github/contributors/YOUR_USERNAME/solar-comparison-study)]()
-[![Issues](https://img.shields.io/github/issues/YOUR_USERNAME/solar-comparison-study)]()
+[![Contributors](https://img.shields.io/github/contributors/azhartoffar/solar-comparison-study)]()
+[![Issues](https://img.shields.io/github/issues/azhartoffar/solar-comparison-study)]()
 
 ---
 
@@ -113,7 +113,7 @@ solar-comparison-study/
 ### Contributors (Firmware / Software)
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/solar-comparison-study.git
+git clone https://github.com/azhartoffar/solar-comparison-study.git
 cd solar-comparison-study
 git checkout develop       # all work branches off develop, not main
 ```
@@ -156,7 +156,7 @@ See [firmware/README.md](firmware/README.md) for build/flash instructions and [a
 
 This project welcomes contributors with interests in **embedded systems, electronics, renewable energy, data analysis, or technical writing**. Hardware access is not required for many contributions.
 
-- Browse [`good-first-issue`](https://github.com/YOUR_USERNAME/solar-comparison-study/issues?q=label%3Agood-first-issue) — many are documentation and research tasks
+- Browse [`good-first-issue`](https://github.com/azhartoffar/solar-comparison-study/issues?q=label%3Agood-first-issue) — many are documentation and research tasks
 - Weigh in on the [current sensor decision](docs/decisions/001-current-sensor-choice.md) — electronics expertise welcome
 - Review wiring diagrams and flag safety concerns
 - Help with Python analysis pipeline (Phase 8)
@@ -170,7 +170,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before your first PR.
 
 **[YOUR NAME]** · Cape Town, South Africa
 [your.email@example.com](mailto:your.email@example.com)
-GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+GitHub: [@azhartoffar](https://github.com/azhartoffar)
 
 ---
 

@@ -23,7 +23,7 @@ Thank you for your interest in contributing. This document explains how to work 
 1. **Fork** the repository on GitHub
 2. **Clone** your fork locally:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/solar-comparison-study.git
+   git clone https://github.com/azhartoffar/solar-comparison-study.git
    cd solar-comparison-study
    ```
 3. **Add the upstream remote:**
